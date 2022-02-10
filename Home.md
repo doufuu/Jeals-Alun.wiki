@@ -10,10 +10,10 @@
    2. [Player's Role]()
 
 # 1:Game Overview
-* TITLE: Cosmic Calamities
-* PLATFORM: PC Standalone
-* GENRE: Action/Adventure
-* RATING: (E) ESRB
-* TARGET: Casual gamers (aging from 8-1
+* TITLE: Jeals Alun
+* PLATFORM: PC
+* GENRE: Action/Adventure/Puzzle
+* RATING: T
+* TARGET: Casual gamers (13+)
 
 

@@ -22,6 +22,8 @@ Jeals Alun is a family-friendly adventure game where players take the role of th
 
 # 2: Game Features
 
+## 2.1: Unique Selling Points
+
 
 
 

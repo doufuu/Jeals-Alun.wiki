@@ -10,5 +10,10 @@
    2. [Player's Role]()
 
 # 1:Game Overview
+* TITLE: Cosmic Calamities
+* PLATFORM: PC Standalone
+* GENRE: Action/Adventure
+* RATING: (E) ESRB
+* TARGET: Casual gamers (aging from 8-1
 
 

@@ -1,17 +1,15 @@
 # CONTENTS
 1. [Game Overview](#1-Game-Overview)
    1. [High Concept](#11-High-Concept)
-2. [Features]()
-   1. [Unique Selling Points]()
+2. [Features](#2-Game-Features)
+   1. [Unique Selling Points](#21-Unique-Selling-Points)
 3. [Objectives]()
    1. [Sub Objectives]()
 4. [Premise]()
    1. [Game's Setting]()
    2. [Player's Role]()
-***
 
 ***
-
 
 # 1: Game Overview
 * TITLE: Jeals Alun
@@ -31,5 +29,8 @@ Jeals Alun is a family-friendly adventure game where players take the role of th
 * Comedic story and characters
 * Fun for all ages
 
-> 
+***
+
+# 3: Game Objectives
+
 

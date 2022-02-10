@@ -8,6 +8,7 @@
 4. [Premise]()
    1. [Game's Setting]()
    2. [Player's Role]()
+
 >
 
 # 1: Game Overview
@@ -27,6 +28,7 @@ Jeals Alun is a family-friendly adventure game where players take the role of th
 * Cartoon Art Style
 * Comedic story and characters
 * Fun for all ages
+
 >
 
 

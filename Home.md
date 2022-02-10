@@ -9,7 +9,7 @@
    1. [Game's Setting]()
    2. [Player's Role]()
 
-# 1:Game Overview
+# 1: Game Overview
 * TITLE: Jeals Alun
 * PLATFORM: PC
 * GENRE: Action/Adventure/Puzzle

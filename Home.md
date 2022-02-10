@@ -1,6 +1,6 @@
 # CONTENTS
 1. [Game Overview](#1:-Game-Overview)
-   1. [High Concept](#High-Concept)
+   1. [High Concept](#1.1:-High-Concept)
 2. [Features]()
    1. [Unique Selling Points]()
 3. [Objectives]()

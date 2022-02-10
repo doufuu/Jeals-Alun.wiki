@@ -19,7 +19,7 @@
 * TARGET: Casual gamers (13+)
 
 ## 1.1: High Concept
-Jeals Alun is a family-friendly adventure game where players take the role of the Spasien being, Jeals Alun. On his way home from a party on Klsemak planet, Jeals drunk flew his ship and crashed on an uninhabited planet. Players must accomplish the various tasks in order to make his ship function again. 
+Jeals Alun is a family-friendly adventure game where players take the role of the Spasien being, Jeals Alun. On his way to the next party from a party on Klsemak planet, Alun drunk flew his ship and crashed on an uninhabited planet. Players must accomplish the various tasks in order to make his ship function again. 
 > *Drink and flying are bad habits, Jeals Alun for sure learned his lesson... right?*
 
 # 2: Game Features
@@ -40,8 +40,10 @@ Players face the sub-objective of navigating through the planet to find parts. T
 ***
 
 # 4: The Premise 
+Jeals Alun is a space adventure featuring Spasien being from planet Spasten. As a college student for the University of Ashlut, Alun was on his way to another party. This party contained a possible future employer for Alun, he needs to find ship parts ASAP in order to secure that future job!
 
 ## 4.1: Game Setting
+The game setting is on an uninhabited planet, which the player can explore. The game will consist of various locations players can teleport to, where the broken spaceship will be set as "home".
 
 ## 4.2: Player's Role
-
+The player will take on the role of Jeals Alun and will have to solve puzzles in order to collect spaceship parts and return them back to his broken ship so he can fix the ship and leave. 

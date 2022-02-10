@@ -9,7 +9,7 @@
    1. [Game's Setting]()
    2. [Player's Role]()
 
-> s
+>    
 
 # 1: Game Overview
 * TITLE: Jeals Alun

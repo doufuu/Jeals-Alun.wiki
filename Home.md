@@ -5,7 +5,7 @@
    1. [Unique Selling Points](#21-Unique-Selling-Points)
 3. [Objectives](#3-Game-Objectives)
    1. [Sub-Objectives](#31-Sub-Objectives)
-4. [Premise]()
+4. [Premise](#4The-Premise)
    1. [Game's Setting]()
    2. [Player's Role]()
 
@@ -35,6 +35,8 @@ Jeals Alun is a family-friendly adventure game where players take the role of th
 The objective of the game is to explore the uninhabited planet you have crashed at. At the same time, you must collect new spaceship parts in order to fix your spaceship, and collecting various things can give you more powerups! 
 
 ## 3.1: Sub-Objectives
+Players face the sub-objective of navigating through the planet to find parts. The player may also face puzzles that they must solve in order to reach the part.
 
+***
 
-
+# 4: The Premise 

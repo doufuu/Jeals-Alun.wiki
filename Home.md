@@ -6,8 +6,8 @@
 3. [Objectives](#3-Game-Objectives)
    1. [Sub-Objectives](#31-Sub-Objectives)
 4. [The Premise](#4-The-Premise)
-   1. [Game's Setting]()
-   2. [Player's Role]()
+   1. [Game's Setting](#41-Game-Setting)
+   2. [Player's Role](#42-Player's-Role)
 
 ***
 
@@ -40,3 +40,8 @@ Players face the sub-objective of navigating through the planet to find parts. T
 ***
 
 # 4: The Premise 
+
+## 4.1: Game Setting
+
+## 4.2: Player's Role
+

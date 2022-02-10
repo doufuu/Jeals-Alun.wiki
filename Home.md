@@ -16,9 +16,12 @@
 * RATING: T
 * TARGET: Casual gamers (13+)
 
-# 1.1: High Concept
+## 1.1: High Concept
 Jeals Alun is a family-friendly adventure game where players take the role of the Spasien being, Jeals Alun. On his way home from a party on Klsemak planet, Jeals drunk flew his ship and crashed on an uninhabited planet. Players must accomplish the various tasks in order to make his ship function again. 
 > *Drink and flying are bad habits, Jeals Alun for sure learned his lesson... right?*
+
+# 2: Game Features
+
 
 
 

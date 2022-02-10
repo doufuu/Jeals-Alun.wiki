@@ -5,7 +5,7 @@
    1. [Unique Selling Points](#21-Unique-Selling-Points)
 3. [Objectives](#3-Game-Objectives)
    1. [Sub-Objectives](#31-Sub-Objectives)
-4. [The Premise](#4The-Premise)
+4. [The Premise](#4-The-Premise)
    1. [Game's Setting]()
    2. [Player's Role]()
 

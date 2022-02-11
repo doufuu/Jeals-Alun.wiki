@@ -1,3 +1,8 @@
+# COVER PAGE
+## Game Title: Jeals Alun
+## Developer: Bobby Ouyang
+## Version 1 (Feb. 10, 2022)
+
 # CONTENTS
 1. [Game Overview](#1-Game-Overview)
    1. [High Concept](#11-High-Concept)
